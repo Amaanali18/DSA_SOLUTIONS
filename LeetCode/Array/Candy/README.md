@@ -1,0 +1,65 @@
+# Candy
+
+## Problem Information
+
+| Property | Value |
+|----------|-------|
+| **Platform** | LeetCode |
+| **Difficulty** | Hard |
+| **URL** | [https://leetcode.com/problems/candy/submissions/2205584044/](https://leetcode.com/problems/candy/submissions/2205584044/) |
+| **Problem ID** | candy |
+| **Language** | Java |
+| **Runtime** | 4 ms |
+| **Memory** | 51668000 MB |
+| **Accepted At** | 2026-11-29T05:07:58.000Z |
+
+## Tags
+
+`Array`, `Greedy`
+
+## Problem Statement
+
+There are `n` children standing in a line.
+
+Each child is assigned a rating value given in the integer array `ratings`.
+
+You are giving candies to these children subjected to the following requirements:
+
+	- Each child must have **at least** one candy.
+
+	- Children with a **higher** rating get more candies than their neighbors.
+
+Return the **minimum** number of candies you need to have to distribute the candies to the children.
+
+&nbsp;
+
+Example 1:**
+
+```
+
+**Input:** ratings = [1,0,2]
+**Output:** 5
+**Explanation:** You can allocate to the first, second and third child with 2, 1, 2 candies respectively.
+
+```
+
+Example 2:**
+
+```
+
+**Input:** ratings = [1,2,2]
+**Output:** 4
+**Explanation:** You can allocate to the first, second and third child with 1, 2, 1 candies respectively.
+The third child gets 1 candy because it satisfies the above two conditions.
+
+```
+
+&nbsp;
+
+**Constraints:**
+
+	- `1 &lt;= n == ratings.length &lt;= 5 * 104`
+
+	- `0 &lt;= ratings[i] &lt;= 5 * 104`
+
+---

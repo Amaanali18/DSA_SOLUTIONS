@@ -1,0 +1,16 @@
+{
+  "title": "Candy",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/candy/submissions/2205584044/",
+  "difficulty": "Hard",
+  "language": "Java",
+  "runtime": 4,
+  "memory": 51668000,
+  "tags": [
+    "Array",
+    "Greedy"
+  ],
+  "acceptedAt": "2026-11-29T05:07:58.000Z",
+  "contest": null,
+  "problemId": "candy"
+}
