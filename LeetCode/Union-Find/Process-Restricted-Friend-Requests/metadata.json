@@ -1,0 +1,16 @@
+{
+  "title": "Process Restricted Friend Requests",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/process-restricted-friend-requests/submissions/2205579460/?envType=daily-question&envId=2026-11-29",
+  "difficulty": "Hard",
+  "language": "Java",
+  "runtime": 56,
+  "memory": 46908000,
+  "tags": [
+    "Union-Find",
+    "Graph Theory"
+  ],
+  "acceptedAt": "2026-11-29T04:57:40.000Z",
+  "contest": null,
+  "problemId": "process-restricted-friend-requests"
+}
