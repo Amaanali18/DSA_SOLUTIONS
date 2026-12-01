@@ -1,0 +1,15 @@
+{
+  "title": "Ugly Number",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/ugly-number/submissions/2207188981/",
+  "difficulty": "Easy",
+  "language": "Java",
+  "runtime": 2,
+  "memory": 41640000,
+  "tags": [
+    "Math"
+  ],
+  "acceptedAt": "2026-12-01T13:17:50.000Z",
+  "contest": null,
+  "problemId": "ugly-number"
+}
