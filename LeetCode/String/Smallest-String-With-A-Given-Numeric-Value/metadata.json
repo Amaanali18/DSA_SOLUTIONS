@@ -1,0 +1,16 @@
+{
+  "title": "Smallest String With A Given Numeric Value",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/smallest-string-with-a-given-numeric-value/submissions/2208036059/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 13,
+  "memory": 46392000,
+  "tags": [
+    "String",
+    "Greedy"
+  ],
+  "acceptedAt": "2026-12-02T16:06:08.000Z",
+  "contest": null,
+  "problemId": "smallest-string-with-a-given-numeric-value"
+}
