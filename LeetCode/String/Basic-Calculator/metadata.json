@@ -1,0 +1,18 @@
+{
+  "title": "Basic Calculator",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/basic-calculator/submissions/2208755369/?envType=problem-list-v2&envId=math",
+  "difficulty": "Hard",
+  "language": "Java",
+  "runtime": 12,
+  "memory": 46112000,
+  "tags": [
+    "Math",
+    "String",
+    "Stack",
+    "Recursion"
+  ],
+  "acceptedAt": "2026-12-03T16:10:43.000Z",
+  "contest": null,
+  "problemId": "basic-calculator"
+}
