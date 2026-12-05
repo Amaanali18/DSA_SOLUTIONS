@@ -1,0 +1,17 @@
+{
+  "title": "Resulting String After Adjacent Removals",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/submissions/2209936210/?envType=daily-question&envId=2026-12-05",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 88,
+  "memory": 47660000,
+  "tags": [
+    "String",
+    "Stack",
+    "Simulation"
+  ],
+  "acceptedAt": "2026-12-05T11:15:19.000Z",
+  "contest": null,
+  "problemId": "resulting-string-after-adjacent-removals"
+}
