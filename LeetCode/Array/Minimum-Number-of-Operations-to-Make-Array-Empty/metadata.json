@@ -1,0 +1,18 @@
+{
+  "title": "Minimum Number of Operations to Make Array Empty",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-number-of-operations-to-make-array-empty/submissions/2210784549/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 22,
+  "memory": 89276000,
+  "tags": [
+    "Array",
+    "Hash Table",
+    "Greedy",
+    "Counting"
+  ],
+  "acceptedAt": "2026-12-06T13:17:27.000Z",
+  "contest": null,
+  "problemId": "minimum-number-of-operations-to-make-array-empty"
+}
