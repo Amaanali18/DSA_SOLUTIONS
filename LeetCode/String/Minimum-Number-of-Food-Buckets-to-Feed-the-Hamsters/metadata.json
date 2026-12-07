@@ -1,0 +1,17 @@
+{
+  "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/submissions/2211622352/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 4,
+  "memory": 46016000,
+  "tags": [
+    "String",
+    "Dynamic Programming",
+    "Greedy"
+  ],
+  "acceptedAt": "2026-12-07T15:35:30.000Z",
+  "contest": null,
+  "problemId": "minimum-number-of-food-buckets-to-feed-the-hamsters"
+}
