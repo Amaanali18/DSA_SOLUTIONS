@@ -1,0 +1,16 @@
+{
+  "title": "Minimum Average Difference",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-average-difference/submissions/2212448152/?envType=daily-question&envId=2026-12-08",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 5,
+  "memory": 92496000,
+  "tags": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "acceptedAt": "2026-12-08T15:17:01.000Z",
+  "contest": null,
+  "problemId": "minimum-average-difference"
+}
