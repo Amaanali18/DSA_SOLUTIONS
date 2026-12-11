@@ -1,0 +1,18 @@
+{
+  "title": "Minimum Size Subarray Sum",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-size-subarray-sum/submissions/2214848409/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 1,
+  "memory": 68576000,
+  "tags": [
+    "Array",
+    "Binary Search",
+    "Sliding Window",
+    "Prefix Sum"
+  ],
+  "acceptedAt": "2026-12-11T15:51:30.000Z",
+  "contest": null,
+  "problemId": "minimum-size-subarray-sum"
+}
