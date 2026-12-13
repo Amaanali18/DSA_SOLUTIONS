@@ -1,0 +1,15 @@
+{
+  "title": "Replace All Digits with Characters",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/replace-all-digits-with-characters/submissions/2215919520/?envType=daily-question&envId=2026-12-13",
+  "difficulty": "Easy",
+  "language": "Java",
+  "runtime": 0,
+  "memory": 42024000,
+  "tags": [
+    "String"
+  ],
+  "acceptedAt": "2026-12-13T05:36:45.000Z",
+  "contest": null,
+  "problemId": "replace-all-digits-with-characters"
+}
