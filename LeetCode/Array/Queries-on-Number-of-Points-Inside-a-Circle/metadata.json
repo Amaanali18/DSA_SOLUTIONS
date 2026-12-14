@@ -1,0 +1,17 @@
+{
+  "title": "Queries on Number of Points Inside a Circle",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/queries-on-number-of-points-inside-a-circle/submissions/2216769929/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 45,
+  "memory": 46608000,
+  "tags": [
+    "Array",
+    "Math",
+    "Geometry"
+  ],
+  "acceptedAt": "2026-12-14T09:43:00.000Z",
+  "contest": null,
+  "problemId": "queries-on-number-of-points-inside-a-circle"
+}
