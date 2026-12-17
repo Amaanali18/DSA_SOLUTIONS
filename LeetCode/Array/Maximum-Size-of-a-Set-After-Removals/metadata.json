@@ -1,0 +1,17 @@
+{
+  "title": "Maximum Size of a Set After Removals",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/maximum-size-of-a-set-after-removals/submissions/2219177715/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 28,
+  "memory": 56224000,
+  "tags": [
+    "Array",
+    "Hash Table",
+    "Greedy"
+  ],
+  "acceptedAt": "2026-12-17T13:41:28.000Z",
+  "contest": null,
+  "problemId": "maximum-size-of-a-set-after-removals"
+}
