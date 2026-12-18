@@ -1,0 +1,16 @@
+{
+  "title": "Absolute Difference Between Maximum and Minimum K Elements",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/absolute-difference-between-maximum-and-minimum-k-elements/submissions/2219750898/",
+  "difficulty": "Easy",
+  "language": "Java",
+  "runtime": 7,
+  "memory": 46136000,
+  "tags": [
+    "Array",
+    "Sorting"
+  ],
+  "acceptedAt": "2026-12-18T10:04:28.000Z",
+  "contest": null,
+  "problemId": "absolute-difference-between-maximum-and-minimum-k-elements"
+}
