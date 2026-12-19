@@ -1,0 +1,17 @@
+{
+  "title": "Check If String Is a Prefix of Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/submissions/2220243003/?envType=daily-question&envId=2026-12-19",
+  "difficulty": "Easy",
+  "language": "Java",
+  "runtime": 2,
+  "memory": 43932000,
+  "tags": [
+    "Array",
+    "Two Pointers",
+    "String"
+  ],
+  "acceptedAt": "2026-12-19T05:59:26.000Z",
+  "contest": null,
+  "problemId": "check-if-string-is-a-prefix-of-array"
+}
