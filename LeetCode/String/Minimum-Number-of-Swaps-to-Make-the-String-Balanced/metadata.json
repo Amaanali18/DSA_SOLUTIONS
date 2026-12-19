@@ -1,0 +1,19 @@
+{
+  "title": "Minimum Number of Swaps to Make the String Balanced",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced/submissions/2220248428/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 126,
+  "memory": 73604000,
+  "tags": [
+    "Two Pointers",
+    "String",
+    "Stack",
+    "Greedy",
+    "Bracket Sequences"
+  ],
+  "acceptedAt": "2026-12-19T06:07:07.000Z",
+  "contest": null,
+  "problemId": "minimum-number-of-swaps-to-make-the-string-balanced"
+}
