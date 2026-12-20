@@ -1,0 +1,17 @@
+{
+  "title": "Sum of Subarray Ranges",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sum-of-subarray-ranges/submissions/2221107547/?envType=daily-question&envId=2026-12-20",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 16,
+  "memory": 45816000,
+  "tags": [
+    "Array",
+    "Stack",
+    "Monotonic Stack"
+  ],
+  "acceptedAt": "2026-12-20T09:57:57.000Z",
+  "contest": null,
+  "problemId": "sum-of-subarray-ranges"
+}
