@@ -1,0 +1,17 @@
+{
+  "title": "Array With Elements Not Equal to Average of Neighbors",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/array-with-elements-not-equal-to-average-of-neighbors/submissions/2223714932/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 47,
+  "memory": 159872000,
+  "tags": [
+    "Array",
+    "Greedy",
+    "Sorting"
+  ],
+  "acceptedAt": "2026-12-24T05:02:45.000Z",
+  "contest": null,
+  "problemId": "array-with-elements-not-equal-to-average-of-neighbors"
+}
