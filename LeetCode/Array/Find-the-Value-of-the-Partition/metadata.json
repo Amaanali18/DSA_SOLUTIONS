@@ -1,0 +1,16 @@
+{
+  "title": "Find the Value of the Partition",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-the-value-of-the-partition/submissions/2224622681/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 22,
+  "memory": 64140000,
+  "tags": [
+    "Array",
+    "Sorting"
+  ],
+  "acceptedAt": "2026-12-25T14:50:21.000Z",
+  "contest": null,
+  "problemId": "find-the-value-of-the-partition"
+}
