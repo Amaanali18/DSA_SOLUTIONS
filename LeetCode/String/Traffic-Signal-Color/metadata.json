@@ -1,0 +1,17 @@
+{
+  "title": "Traffic Signal Color",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/traffic-signal-color/submissions/2225993543/?envType=daily-question&envId=2026-12-27",
+  "difficulty": "Easy",
+  "language": "Java",
+  "runtime": 1,
+  "memory": 43132000,
+  "tags": [
+    "Math",
+    "String",
+    "Simulation"
+  ],
+  "acceptedAt": "2026-12-27T14:36:31.000Z",
+  "contest": null,
+  "problemId": "traffic-signal-color"
+}
