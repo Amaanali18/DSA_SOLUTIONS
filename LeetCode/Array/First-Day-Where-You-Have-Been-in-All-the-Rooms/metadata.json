@@ -1,0 +1,16 @@
+{
+  "title": "First Day Where You Have Been in All the Rooms",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/first-day-where-you-have-been-in-all-the-rooms/submissions/2226718103/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 8,
+  "memory": 80832000,
+  "tags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "acceptedAt": "2026-12-28T14:46:48.000Z",
+  "contest": null,
+  "problemId": "first-day-where-you-have-been-in-all-the-rooms"
+}
