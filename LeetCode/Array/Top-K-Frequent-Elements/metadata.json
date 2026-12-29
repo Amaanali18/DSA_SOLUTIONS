@@ -1,0 +1,22 @@
+{
+  "title": "Top K Frequent Elements",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/top-k-frequent-elements/submissions/2227360836/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 15,
+  "memory": 47208000,
+  "tags": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Bucket Sort",
+    "Counting",
+    "Quickselect"
+  ],
+  "acceptedAt": "2026-12-29T11:28:17.000Z",
+  "contest": null,
+  "problemId": "top-k-frequent-elements"
+}
