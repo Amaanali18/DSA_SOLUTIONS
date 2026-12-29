@@ -1,0 +1,15 @@
+{
+  "title": "Check if Number is a Sum of Powers of Three",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/check-if-number-is-a-sum-of-powers-of-three/submissions/2227365466/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 0,
+  "memory": 41380000,
+  "tags": [
+    "Math"
+  ],
+  "acceptedAt": "2026-12-29T11:37:27.000Z",
+  "contest": null,
+  "problemId": "check-if-number-is-a-sum-of-powers-of-three"
+}
