@@ -1,0 +1,17 @@
+{
+  "title": "Sum of Beauty of All Substrings",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sum-of-beauty-of-all-substrings/submissions/2227369709/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 73,
+  "memory": 43920000,
+  "tags": [
+    "Hash Table",
+    "String",
+    "Counting"
+  ],
+  "acceptedAt": "2026-12-29T11:45:58.000Z",
+  "contest": null,
+  "problemId": "sum-of-beauty-of-all-substrings"
+}
