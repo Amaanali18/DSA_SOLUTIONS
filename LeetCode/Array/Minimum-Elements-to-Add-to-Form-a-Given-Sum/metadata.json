@@ -1,0 +1,16 @@
+{
+  "title": "Minimum Elements to Add to Form a Given Sum",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-elements-to-add-to-form-a-given-sum/submissions/2227372804/",
+  "difficulty": "Medium",
+  "language": "Java",
+  "runtime": 1,
+  "memory": 87372000,
+  "tags": [
+    "Array",
+    "Greedy"
+  ],
+  "acceptedAt": "2026-12-29T11:52:07.000Z",
+  "contest": null,
+  "problemId": "minimum-elements-to-add-to-form-a-given-sum"
+}
