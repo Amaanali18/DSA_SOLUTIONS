@@ -1,0 +1,16 @@
+{
+  "title": "First Bad Version",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/first-bad-version/submissions/2229352753/?envType=daily-question&envId=2027-01-01",
+  "difficulty": "Easy",
+  "language": "Java",
+  "runtime": 14,
+  "memory": 41784000,
+  "tags": [
+    "Binary Search",
+    "Interactive"
+  ],
+  "acceptedAt": "2027-01-01T09:25:24.000Z",
+  "contest": null,
+  "problemId": "first-bad-version"
+}
