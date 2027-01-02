@@ -1,0 +1,16 @@
+{
+  "title": "Second Largest Digit in a String",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/second-largest-digit-in-a-string/submissions/2230038245/?envType=daily-question&envId=2027-01-02",
+  "difficulty": "Easy",
+  "language": "Java",
+  "runtime": 1,
+  "memory": 43452000,
+  "tags": [
+    "Hash Table",
+    "String"
+  ],
+  "acceptedAt": "2027-01-02T07:26:42.000Z",
+  "contest": null,
+  "problemId": "second-largest-digit-in-a-string"
+}
